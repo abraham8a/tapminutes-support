@@ -113,6 +113,6 @@ Basic limits (3/day, 6/week, 20 minutes), shared allowance across recordings and
 
 ## Before publishing
 
-- Replace the screenshots in `assets/screenshots/` with 1.6 screens (same file names): `record-iphone.jpg`, `minutes-iphone.jpg`, `bookmarks.jpg`, `pdf-branding.jpg`, `history-ipad.jpg`. The current images show the earlier design and no longer match the text about the docked player and pinned search.
+- Screenshots: `record-iphone.jpg`, `minutes-iphone.jpg`, `bookmarks.jpg` and `history-ipad.jpg` were replaced on November 19 with captures from the 1.6 app (fictional demo data). `pdf-branding.jpg` is the previous PDF preview and still applies.
 - Optionally add Apple Watch screenshots and reference them in the Apple Watch section.
 - Confirm the one-time purchases and subscriptions are live in App Store Connect before removing the "when shown in the app" wording.
